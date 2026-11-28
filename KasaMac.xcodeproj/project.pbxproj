@@ -11,13 +11,15 @@
 		5EE7E4172C39D95600FC542B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EE7E4162C39D95600FC542B /* ContentView.swift */; };
 		5EE7E4192C39D95700FC542B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5EE7E4182C39D95700FC542B /* Assets.xcassets */; };
 		5EE7E41C2C39D95700FC542B /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5EE7E41B2C39D95700FC542B /* Preview Assets.xcassets */; };
-		5EE7E4252C39D9C700FC542B /* plug.py in Resources */ = {isa = PBXBuildFile; fileRef = 5EE7E4242C39D9C700FC542B /* plug.py */; };
-		5EE7E4272C39D9D200FC542B /* power.py in Resources */ = {isa = PBXBuildFile; fileRef = 5EE7E4262C39D9D200FC542B /* power.py */; };
-		5EE7E4292C39DBFF00FC542B /* PythonRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EE7E4282C39DBFF00FC542B /* PythonRunner.swift */; };
-		5EE7E42C2C39DC3300FC542B /* PythonKit in Frameworks */ = {isa = PBXBuildFile; productRef = 5EE7E42B2C39DC3300FC542B /* PythonKit */; };
-		5EE7E42E2C39F1F600FC542B /* PlugRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EE7E42D2C39F1F600FC542B /* PlugRowView.swift */; };
-		5EE7E4302C4388D700FC542B /* KasaViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EE7E42F2C4388D700FC542B /* KasaViewModel.swift */; };
-		5EE7E4332C44B52700FC542B /* BatteryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EE7E4322C44B52700FC542B /* BatteryView.swift */; };
+		A1B2C3112C50000100FC542B /* KasaPlug.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3102C50000100FC542B /* KasaPlug.swift */; };
+		A1B2C3132C50000100FC542B /* BatteryMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3122C50000100FC542B /* BatteryMonitor.swift */; };
+		A1B2C3152C50000100FC542B /* KasaService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3142C50000100FC542B /* KasaService.swift */; };
+		A1B2C3172C50000100FC542B /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3162C50000100FC542B /* KeychainHelper.swift */; };
+		A1B2C3192C50000100FC542B /* KasaViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3182C50000100FC542B /* KasaViewModel.swift */; };
+		A1B2C31B2C50000100FC542B /* PlugListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C31A2C50000100FC542B /* PlugListView.swift */; };
+		A1B2C31D2C50000100FC542B /* BatteryOptimizerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C31C2C50000100FC542B /* BatteryOptimizerView.swift */; };
+		A1B2C31F2C50000100FC542B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C31E2C50000100FC542B /* SettingsView.swift */; };
+		A1B2C3212C50000100FC542B /* kasa_cli.py in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3202C50000100FC542B /* kasa_cli.py */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -27,12 +29,15 @@
 		5EE7E4182C39D95700FC542B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		5EE7E41B2C39D95700FC542B /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		5EE7E41D2C39D95700FC542B /* KasaMac.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = KasaMac.entitlements; sourceTree = "<group>"; };
-		5EE7E4242C39D9C700FC542B /* plug.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = plug.py; sourceTree = "<group>"; };
-		5EE7E4262C39D9D200FC542B /* power.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = power.py; sourceTree = "<group>"; };
-		5EE7E4282C39DBFF00FC542B /* PythonRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PythonRunner.swift; sourceTree = "<group>"; };
-		5EE7E42D2C39F1F600FC542B /* PlugRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlugRowView.swift; sourceTree = "<group>"; };
-		5EE7E42F2C4388D700FC542B /* KasaViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KasaViewModel.swift; sourceTree = "<group>"; };
-		5EE7E4322C44B52700FC542B /* BatteryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryView.swift; sourceTree = "<group>"; };
+		A1B2C3102C50000100FC542B /* KasaPlug.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KasaPlug.swift; sourceTree = "<group>"; };
+		A1B2C3122C50000100FC542B /* BatteryMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryMonitor.swift; sourceTree = "<group>"; };
+		A1B2C3142C50000100FC542B /* KasaService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KasaService.swift; sourceTree = "<group>"; };
+		A1B2C3162C50000100FC542B /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		A1B2C3182C50000100FC542B /* KasaViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KasaViewModel.swift; sourceTree = "<group>"; };
+		A1B2C31A2C50000100FC542B /* PlugListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlugListView.swift; sourceTree = "<group>"; };
+		A1B2C31C2C50000100FC542B /* BatteryOptimizerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryOptimizerView.swift; sourceTree = "<group>"; };
+		A1B2C31E2C50000100FC542B /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A1B2C3202C50000100FC542B /* kasa_cli.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = kasa_cli.py; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -40,7 +45,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				5EE7E42C2C39DC3300FC542B /* PythonKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -66,10 +70,11 @@
 		5EE7E4132C39D95600FC542B /* KasaMac */ = {
 			isa = PBXGroup;
 			children = (
-				5EE7E4312C43899400FC542B /* Views */,
-				5EE7E4282C39DBFF00FC542B /* PythonRunner.swift */,
-				5EE7E42F2C4388D700FC542B /* KasaViewModel.swift */,
 				5EE7E4142C39D95600FC542B /* KasaMacApp.swift */,
+				A1B2C3012C50000100FC542B /* Models */,
+				A1B2C3022C50000100FC542B /* Services */,
+				A1B2C3032C50000100FC542B /* ViewModels */,
+				5EE7E4312C43899400FC542B /* Views */,
 				5EE7E4232C39D9AA00FC542B /* Python Files */,
 				5EE7E41A2C39D95700FC542B /* Preview Content */,
 				5EE7E4182C39D95700FC542B /* Assets.xcassets */,
@@ -89,8 +94,7 @@
 		5EE7E4232C39D9AA00FC542B /* Python Files */ = {
 			isa = PBXGroup;
 			children = (
-				5EE7E4262C39D9D200FC542B /* power.py */,
-				5EE7E4242C39D9C700FC542B /* plug.py */,
+				A1B2C3202C50000100FC542B /* kasa_cli.py */,
 			);
 			path = "Python Files";
 			sourceTree = "<group>";
@@ -98,11 +102,38 @@
 		5EE7E4312C43899400FC542B /* Views */ = {
 			isa = PBXGroup;
 			children = (
-				5EE7E42D2C39F1F600FC542B /* PlugRowView.swift */,
 				5EE7E4162C39D95600FC542B /* ContentView.swift */,
-				5EE7E4322C44B52700FC542B /* BatteryView.swift */,
+				A1B2C31A2C50000100FC542B /* PlugListView.swift */,
+				A1B2C31C2C50000100FC542B /* BatteryOptimizerView.swift */,
+				A1B2C31E2C50000100FC542B /* SettingsView.swift */,
 			);
 			path = Views;
+			sourceTree = "<group>";
+		};
+		A1B2C3012C50000100FC542B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3102C50000100FC542B /* KasaPlug.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A1B2C3022C50000100FC542B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3122C50000100FC542B /* BatteryMonitor.swift */,
+				A1B2C3142C50000100FC542B /* KasaService.swift */,
+				A1B2C3162C50000100FC542B /* KeychainHelper.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A1B2C3032C50000100FC542B /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3182C50000100FC542B /* KasaViewModel.swift */,
+			);
+			path = ViewModels;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -121,9 +152,6 @@
 			dependencies = (
 			);
 			name = KasaMac;
-			packageProductDependencies = (
-				5EE7E42B2C39DC3300FC542B /* PythonKit */,
-			);
 			productName = KasaMac;
 			productReference = 5EE7E4112C39D95600FC542B /* KasaMac.app */;
 			productType = "com.apple.product-type.application";
@@ -152,9 +180,6 @@
 				Base,
 			);
 			mainGroup = 5EE7E4082C39D95600FC542B;
-			packageReferences = (
-				5EE7E42A2C39DC3300FC542B /* XCRemoteSwiftPackageReference "PythonKit" */,
-			);
 			productRefGroup = 5EE7E4122C39D95600FC542B /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -169,8 +194,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				5EE7E4272C39D9D200FC542B /* power.py in Resources */,
-				5EE7E4252C39D9C700FC542B /* plug.py in Resources */,
+				A1B2C3212C50000100FC542B /* kasa_cli.py in Resources */,
 				5EE7E41C2C39D95700FC542B /* Preview Assets.xcassets in Resources */,
 				5EE7E4192C39D95700FC542B /* Assets.xcassets in Resources */,
 			);
@@ -183,12 +207,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				5EE7E4332C44B52700FC542B /* BatteryView.swift in Sources */,
-				5EE7E4292C39DBFF00FC542B /* PythonRunner.swift in Sources */,
-				5EE7E4172C39D95600FC542B /* ContentView.swift in Sources */,
-				5EE7E4302C4388D700FC542B /* KasaViewModel.swift in Sources */,
 				5EE7E4152C39D95600FC542B /* KasaMacApp.swift in Sources */,
-				5EE7E42E2C39F1F600FC542B /* PlugRowView.swift in Sources */,
+				5EE7E4172C39D95600FC542B /* ContentView.swift in Sources */,
+				A1B2C3112C50000100FC542B /* KasaPlug.swift in Sources */,
+				A1B2C3132C50000100FC542B /* BatteryMonitor.swift in Sources */,
+				A1B2C3152C50000100FC542B /* KasaService.swift in Sources */,
+				A1B2C3172C50000100FC542B /* KeychainHelper.swift in Sources */,
+				A1B2C3192C50000100FC542B /* KasaViewModel.swift in Sources */,
+				A1B2C31B2C50000100FC542B /* PlugListView.swift in Sources */,
+				A1B2C31D2C50000100FC542B /* BatteryOptimizerView.swift in Sources */,
+				A1B2C31F2C50000100FC542B /* SettingsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -326,7 +354,9 @@
 				ENABLE_HARDENED_RUNTIME = NO;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "KasaMac discovers and controls TP-Link Kasa smart plugs on your local network.";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -352,7 +382,9 @@
 				ENABLE_HARDENED_RUNTIME = NO;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "KasaMac discovers and controls TP-Link Kasa smart plugs on your local network.";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -387,25 +419,6 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
-
-/* Begin XCRemoteSwiftPackageReference section */
-		5EE7E42A2C39DC3300FC542B /* XCRemoteSwiftPackageReference "PythonKit" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/pvieito/PythonKit";
-			requirement = {
-				branch = master;
-				kind = branch;
-			};
-		};
-/* End XCRemoteSwiftPackageReference section */
-
-/* Begin XCSwiftPackageProductDependency section */
-		5EE7E42B2C39DC3300FC542B /* PythonKit */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 5EE7E42A2C39DC3300FC542B /* XCRemoteSwiftPackageReference "PythonKit" */;
-			productName = PythonKit;
-		};
-/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 5EE7E4092C39D95600FC542B /* Project object */;
 }

@@ -1,0 +1,17 @@
+# macOS / Xcode
+.DS_Store
+*.xcuserdata
+xcuserdata/
+DerivedData/
+build/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+
+# Python
+.venv/
+venv/
+proj_venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
